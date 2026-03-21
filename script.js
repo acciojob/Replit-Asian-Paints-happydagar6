@@ -15,7 +15,7 @@ changeBtn.addEventListener("click", () => {
     }
 
 	document.querySelectorAll(".grid-item").forEach(item => {
-		item.style.backgroundColor = "transparent";
+		item.style.backgroundColor = "white";
 	});
 
 	document.getElementById(blockId).style.backgroundColor = color;
@@ -24,7 +24,7 @@ changeBtn.addEventListener("click", () => {
 
 resetBtn.addEventListener("click", () => {
 	document.querySelectorAll(".grid-item").forEach(item => {
-		item.style.backgroundColor = "transparent";
+		item.style.backgroundColor = "white";
 	});
 	blockIdInput.value = "";
 });
