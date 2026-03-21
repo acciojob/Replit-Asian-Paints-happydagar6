@@ -10,20 +10,20 @@ changeBtn.addEventListener("click", () => {
 
 	// Reset all items to transparent
 	document.querySelectorAll(".grid-item").forEach(item => {
-		item.style.backgroundColor = "transparent";
+		item.style.setProperty('background-color', 'transparent', 'important');
 	});
 
 	// Apply selected color to selected block
 	if (blockId) {
 		const element = document.getElementById(blockId);
 		if (element) {
-			element.style.backgroundColor = color;
+			element.style.setProperty('background-color', color, 'important');
 		}
 	}
 });
 
 resetBtn.addEventListener("click", () => {
 	document.querySelectorAll(".grid-item").forEach(item => {
-		item.style.backgroundColor = "transparent";
+		item.style.setProperty('background-color', 'transparent', 'important');
 	});
 });
