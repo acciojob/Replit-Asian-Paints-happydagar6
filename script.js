@@ -15,7 +15,10 @@ changeBtn.addEventListener("click", () => {
 
 	// Apply selected color to selected block
 	if (blockId) {
-		document.getElementById(blockId).style.backgroundColor = color;
+		const element = document.getElementById(blockId);
+		if (element) {
+			element.style.backgroundColor = color;
+		}
 	}
 });
 
