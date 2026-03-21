@@ -8,23 +8,19 @@ changeBtn.addEventListener("click", () => {
 	const blockId = blockIdInput.value;
 	const color = colorInput.value;
 
-    // Check if blockId is between 1 and 9
-    if (!blockId || blockId < 1 || blockId > 9) {
-        alert("Please enter a valid block ID (1-9)");
-        return;
-    }
-
+	// Reset all items to transparent
 	document.querySelectorAll(".grid-item").forEach(item => {
-		item.style.setProperty('background-color', 'transparent', 'important');
+		item.style.backgroundColor = "transparent";
 	});
 
-	document.getElementById(blockId).style.setProperty('background-color', color, 'important');
-	blockIdInput.value = "";
+	// Apply selected color to selected block
+	if (blockId) {
+		document.getElementById(blockId).style.backgroundColor = color;
+	}
 });
 
 resetBtn.addEventListener("click", () => {
 	document.querySelectorAll(".grid-item").forEach(item => {
-		item.style.setProperty('background-color', 'transparent', 'important');
+		item.style.backgroundColor = "transparent";
 	});
-	blockIdInput.value = "";
 });
