@@ -17,8 +17,8 @@ changeBtn.addEventListener("click", () => {
 });
 
 resetBtn.addEventListener("click", () => {
-	document.querySelectorAll(".grid-item")
-}).forEach(item => {
-	item.style.backgroundColor = "transparent";
+	document.querySelectorAll(".grid-item").forEach(item => {
+		item.style.backgroundColor = "transparent";
+	});
+	blockIdInput.value = "";
 });
-blockIdInput.value = "";
