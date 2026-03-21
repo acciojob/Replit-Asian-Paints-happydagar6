@@ -8,6 +8,12 @@ changeBtn.addEventListener("click", () => {
 	const blockId = blockIdInput.value;
 	const color = colorInput.value;
 
+    // Check if blockId is between 1 and 9
+    if (!blockId || blockId < 1 || blockId > 9) {
+        alert("Please enter a valid block ID (1-9)");
+        return;
+    }
+
 	document.querySelectorAll(".grid-item").forEach(item => {
 		item.style.backgroundColor = "transparent";
 	});
