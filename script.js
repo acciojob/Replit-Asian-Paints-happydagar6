@@ -15,16 +15,16 @@ changeBtn.addEventListener("click", () => {
     }
 
 	document.querySelectorAll(".grid-item").forEach(item => {
-		item.style.backgroundColor = "white";
+		item.style.setProperty('background-color', 'transparent', 'important');
 	});
 
-	document.getElementById(blockId).style.backgroundColor = color;
+	document.getElementById(blockId).style.setProperty('background-color', color, 'important');
 	blockIdInput.value = "";
 });
 
 resetBtn.addEventListener("click", () => {
 	document.querySelectorAll(".grid-item").forEach(item => {
-		item.style.backgroundColor = "white";
+		item.style.setProperty('background-color', 'transparent', 'important');
 	});
 	blockIdInput.value = "";
 });
